@@ -1,0 +1,1 @@
+Open index.html to preview the final rules PGA leaderboard. Use the buttons to expand both leaderboards.
